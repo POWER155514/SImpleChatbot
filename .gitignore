@@ -1,0 +1,8 @@
+# Virtual environment
+google-chatbot-env/
+venv/
+.env
+temp/
+cache/
+__pycache__/
+*.pyc
